@@ -1,0 +1,177 @@
+body {
+  background-color: rgb(231, 217, 217);
+}
+
+h1 {
+  text-align: center;
+  color: rgb(88, 84, 84);
+}
+
+.box1 {
+  background-color: white;
+  border: none;
+  padding: 20px;
+  color: rgb(19, 18, 18);
+  text-align: left;
+  display: inline-block;
+  margin: 15px;
+  min-height: 100px;
+  padding: 30px;
+}
+
+.one {
+  color: blue;
+}
+
+.two {
+  color: gray;
+}
+
+.box2 {
+  background-color: white;
+  border: none;
+  padding: 20px;
+  color: rgb(19, 18, 18);
+  text-align: left;
+  display: inline-block;
+  margin: 15px;
+  min-height: 100px;
+  padding: 30px;
+  padding-top: 39px;
+}
+
+.three {
+  color: blue;
+}
+
+.four {
+  color: gray;
+}
+
+.box3 {
+  background-color: white;
+  border: none;
+  padding: 20px;
+  color: rgb(19, 18, 18);
+  text-align: left;
+  display: inline-block;
+  margin: 15px;
+  min-height: 100px;
+  padding: 30px;
+  padding-top: 39px;
+}
+
+.five {
+  color: blue;
+}
+
+.six {
+  color: gray;
+}
+
+.box4 {
+  background-color: white;
+  border: none;
+  padding: 20px;
+  color: rgb(19, 18, 18);
+  text-align: left;
+  display: inline-block;
+  margin: 15px;
+  min-height: 100px;
+  padding: 30px;
+  padding-top: 39px;
+}
+
+.seven {
+  color: blue;
+}
+
+.eight {
+  color: gray;
+}
+
+.box5 {
+  background-color: white;
+  border: none;
+  padding: 20px;
+  color: rgb(19, 18, 18);
+  text-align: left;
+  display: inline-block;
+  margin: 15px;
+  min-height: 100px;
+  padding: 30px;
+  padding-top: 39px;
+  padding-right: 40px;
+}
+
+.nine {
+  color: blue;
+}
+
+.ten {
+  color: gray;
+}
+
+.box6 {
+  background-color: white;
+  border: none;
+  padding: 20px;
+  color: rgb(19, 18, 18);
+  text-align: left;
+  display: inline-block;
+  margin: 15px;
+  min-height: 100px;
+  padding: 30px;
+  padding-top: 49px;
+  padding-right: 38px;
+}
+
+.eleven {
+  color: rgb(58, 2, 73);
+}
+
+.twelev {
+  color: gray;
+}
+
+.box7 {
+  background-color: white;
+  border: none;
+  padding: 20px;
+  color: rgb(19, 18, 18);
+  text-align: left;
+  display: inline-block;
+  margin: 15px;
+  min-height: 100px;
+  padding: 30px;
+  padding-top: 49px;
+  padding-right: 29px;
+}
+
+.thirteen {
+  color: rgb(58, 2, 73);
+}
+
+.fourteen {
+  color: gray;
+}
+
+.box8 {
+  background-color: white;
+  border: none;
+  padding: 20px;
+  color: rgb(19, 18, 18);
+  text-align: left;
+  display: inline-block;
+  margin: 15px;
+  min-height: 100px;
+  padding: 30px;
+  padding-top: 40px;
+  padding-right: 21px;
+}
+.fifteen{
+  color: blue;
+}
+.sixteen{
+  color: gray;
+}
